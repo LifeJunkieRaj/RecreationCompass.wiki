@@ -12,11 +12,7 @@
 * Sign up page/modal with form
 * Hyperlink to create an account at bottom of form
 
-## ```/LandingPage```
-* Landing page with background image 
-* Login and Signup Buttons
-
-## ```/```
+## ```/baps```
 * Home Page with a list of nearest beaches and parks
 * Form to add new beaches and/or parks
 
